@@ -50,7 +50,7 @@ public class WordPressSteps extends BaseTest {
     @Then("Search image and verify result")
     public void searchImage() {
 
-        String keyword = "car";
+        String keyword = "Butterfly";
 
         photoPage.searchPhoto(keyword);
 
